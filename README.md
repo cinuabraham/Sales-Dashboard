@@ -15,4 +15,4 @@ This project enabled me to strengthen my skills in
 ✅ Data analysis skills
 ✅ Development of SQL stored procedures
 ✅ Dashboard data visualization and insight generation
-📊  Dashboard Screenshot :![Dashboard Preview](https://github.com/cinuabraham/Churn-Music-Dashboard/blob/main/Churn_Music_Screenshot.png)
+📊  Dashboard Screenshot :![Dashboard Preview](https://github.com/cinuabraham/Sales-Dashboard/blob/main/Sales%20Dashboard.png)
